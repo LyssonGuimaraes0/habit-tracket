@@ -11,7 +11,7 @@ O projeto tem como objetivo permitir que o usuário organize sua rotina, registr
 - MySQL
 - JavaScript
 - HTML5
-- CSS3
+- TailWindCss
 
 ## Funcionalidades
 
@@ -27,4 +27,4 @@ Este projeto faz parte dos meus estudos em Laravel, com o objetivo de praticar o
 
 ---
 
-Projeto desenvolvido para fins de aprendizado.
+Projeto desenvolvido para fins de aprendizado.Creditos ao youtuber [Ygor Combi](https://www.youtube.com/watch?v=2gH4PYUQGEk&list=PLD7Cv06_bpM8zzn66ln1oyx89jZSRFIFL)
