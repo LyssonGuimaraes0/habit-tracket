@@ -11,4 +11,10 @@ class SiteController extends Controller
     {
         return view('home');
     }
+
+    // Dashboard
+    public function dashboard()
+    {
+        return view('dashboard');
+    }
 }
